@@ -9,8 +9,8 @@
 
 | Parameter | Details |
 | :--- | :--- |
-| **Student Name** | R K MADAN |
-| **USN** | 1WA24CS225 |
+| **Student Name** | SHRAVANI APARAJ |
+| **USN** | 1BF24CS284 |
 | **Course Title** | Computer Networks |
 | **Course Code** | 25CS5PCCON |
 | **Semester** | 5th Semester |
